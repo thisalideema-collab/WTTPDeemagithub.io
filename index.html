@@ -1,17 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Deema | Personal Portfolio</title>
-
-    <meta name="description" content="Deema's personal portfolio showcasing Data Science, Data Analytics, Machine Learning, and Web Development projects.">
+    <meta name="description" content="Deema's portfolio showcasing Data Analytics, Machine Learning, and Web Development projects.">
 
     <style>
-        /* ===== GENERAL STYLES ===== */
-
         * {
             margin: 0;
             padding: 0;
@@ -36,10 +31,8 @@
             margin: auto;
         }
 
-        /* ===== NAVIGATION ===== */
-
         header {
-            background: #ffffff;
+            background: #fff;
             padding: 20px 0;
             position: sticky;
             top: 0;
@@ -78,15 +71,13 @@
             color: #a855f7;
         }
 
-        /* ===== HERO SECTION ===== */
-
         .hero {
             min-height: 85vh;
             display: flex;
             align-items: center;
             background: linear-gradient(
                 135deg,
-                #ffffff 0%,
+                #fff 0%,
                 #f5f0ff 55%,
                 #ede9fe 100%
             );
@@ -148,7 +139,7 @@
 
         .btn-primary {
             background: #7c3aed;
-            color: #ffffff;
+            color: #fff;
             box-shadow: 0 5px 15px rgba(124, 58, 237, 0.2);
         }
 
@@ -158,7 +149,7 @@
         }
 
         .btn-secondary {
-            background: #ffffff;
+            background: #fff;
             color: #6d28d9;
             border: 1px solid #ddd6fe;
         }
@@ -167,8 +158,6 @@
             background: #f3e8ff;
             transform: translateY(-3px);
         }
-
-        /* ===== SECTION GENERAL ===== */
 
         section {
             padding: 90px 0;
@@ -199,10 +188,8 @@
             margin: 10px auto 0;
         }
 
-        /* ===== ABOUT SECTION ===== */
-
         .about {
-            background: #ffffff;
+            background: #fff;
         }
 
         .about-content {
@@ -227,21 +214,19 @@
             color: #5b21b6;
         }
 
-        /* ===== SKILLS SECTION ===== */
-
-        .skills-section {
+        .skills-section,
+        .education-section {
             background: #faf8ff;
         }
 
         .skills-grid {
             display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 25px;
         }
 
         .skill-card {
-            background: #ffffff;
+            background: #fff;
             padding: 30px;
             border-radius: 15px;
             border: 1px solid #eee5ff;
@@ -265,16 +250,13 @@
             font-size: 0.95rem;
         }
 
-        /* ===== PROJECTS SECTION ===== */
-
         .projects-section {
-            background: #ffffff;
+            background: #fff;
         }
 
         .projects-grid {
             display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
         }
 
@@ -331,22 +313,17 @@
         .project-link {
             color: #7c3aed;
             font-weight: 700;
+            margin-bottom: 10px;
         }
 
         .project-link:hover {
             color: #4c1d95;
         }
 
-        /* ===== EDUCATION SECTION ===== */
-
-        .education-section {
-            background: #faf8ff;
-        }
-
         .education-card {
             max-width: 800px;
             margin: auto;
-            background: #ffffff;
+            background: #fff;
             padding: 35px;
             border-radius: 15px;
             border: 1px solid #e9d5ff;
@@ -360,22 +337,17 @@
 
         .education-card p {
             color: #7c6b91;
+            margin-bottom: 20px;
         }
 
-        /* ===== CONTACT SECTION ===== */
-
         .contact-section {
-            background: linear-gradient(
-                135deg,
-                #6d28d9,
-                #4c1d95
-            );
-            color: #ffffff;
+            background: linear-gradient(135deg, #6d28d9, #4c1d95);
+            color: #fff;
             text-align: center;
         }
 
         .contact-section .section-heading h2 {
-            color: #ffffff;
+            color: #fff;
         }
 
         .contact-section .section-heading span {
@@ -394,7 +366,7 @@
         }
 
         .contact-buttons .btn-primary {
-            background: #ffffff;
+            background: #fff;
             color: #6d28d9;
         }
 
@@ -404,15 +376,13 @@
 
         .contact-buttons .btn-secondary {
             background: transparent;
-            color: #ffffff;
+            color: #fff;
             border: 1px solid #c4b5fd;
         }
 
         .contact-buttons .btn-secondary:hover {
             background: rgba(255, 255, 255, 0.1);
         }
-
-        /* ===== FOOTER ===== */
 
         footer {
             background: #2e1065;
@@ -422,10 +392,7 @@
             font-size: 0.9rem;
         }
 
-        /* ===== RESPONSIVE DESIGN ===== */
-
         @media (max-width: 768px) {
-
             .container {
                 width: 90%;
             }
@@ -476,7 +443,6 @@
         }
 
         @media (max-width: 480px) {
-
             .hero h1 {
                 font-size: 2.2rem;
             }
@@ -496,13 +462,9 @@
 <body>
 
     <!-- NAVIGATION -->
-
     <header>
         <div class="container navbar">
-
-            <a href="#home" class="logo">
-                Deema<span>.</span>
-            </a>
+            <a href="#home" class="logo">Deema<span>.</span></a>
 
             <nav>
                 <a href="#home">Home</a>
@@ -512,40 +474,27 @@
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </nav>
-
         </div>
     </header>
 
-
     <!-- HERO SECTION -->
-
     <section class="hero" id="home">
         <div class="container">
-
             <div class="hero-content">
+                <div class="hero-label">Welcome to my portfolio</div>
 
-                <div class="hero-label">
-                    Welcome to my portfolio
-                </div>
+                <h1>Hi, I'm <span>Deema</span> 👋</h1>
 
-                <h1>
-                    Hi, I'm <span>Deema</span> 👋
-                </h1>
-
-                <h2>
-                    Aspiring Data Analyst & Developer
-                </h2>
+                <h2>Aspiring Data Analyst &amp; Developer</h2>
 
                 <p>
-                    I am passionate about data analytics,
-                    machine learning, and developing practical
-                    software solutions. I enjoy transforming
-                    data into meaningful insights and solving
+                    I am passionate about data analytics, machine learning,
+                    and developing practical software solutions. I enjoy
+                    transforming data into meaningful insights and solving
                     real-world problems through technology.
                 </p>
 
                 <div class="hero-buttons">
-
                     <a href="#projects" class="btn btn-primary">
                         Explore My Projects
                     </a>
@@ -553,152 +502,118 @@
                     <a href="#contact" class="btn btn-secondary">
                         Contact Me
                     </a>
-
                 </div>
-
             </div>
-
         </div>
     </section>
 
-
     <!-- ABOUT SECTION -->
-
     <section class="about" id="about">
         <div class="container">
-
             <div class="section-heading">
                 <span>Get to know me</span>
                 <h2>About Me</h2>
             </div>
 
             <div class="about-content">
-
                 <p>
-                    I am an aspiring Data Analyst with an
-                    interest in Data Science, Machine Learning,
-                    and Web Development.
+                    I am an aspiring Data Analyst with an interest in
+                    Data Science, Machine Learning, and Web Development.
                 </p>
 
                 <p>
-                    I enjoy working with data, exploring
-                    patterns, building predictive models,
-                    and creating applications that provide
-                    practical solutions to real-world problems.
+                    I enjoy working with data, exploring patterns,
+                    building predictive models, and creating applications
+                    that provide practical solutions to real-world problems.
                 </p>
 
                 <p>
-                    My goal is to continuously improve my
-                    technical and analytical skills while
-                    developing meaningful projects and
-                    growing as a technology professional.
+                    My goal is to continuously improve my technical
+                    and analytical skills while developing meaningful
+                    projects and growing as a technology professional.
                 </p>
 
                 <div class="about-highlight">
                     <strong>My career goal:</strong>
-                    To begin my career as a Data Analyst
-                    and develop expertise in data-driven
-                    decision-making, with a long-term
-                    aspiration to become a lecturer.
+                    To begin my career as a Data Analyst and develop
+                    expertise in data-driven decision-making, with a
+                    long-term aspiration to become a lecturer.
                 </div>
-
             </div>
-
         </div>
     </section>
 
-
     <!-- SKILLS SECTION -->
-
     <section class="skills-section" id="skills">
         <div class="container">
-
             <div class="section-heading">
                 <span>What I work with</span>
                 <h2>Technical Skills</h2>
                 <p>
-                    Technologies and tools I use for
-                    data analysis, machine learning,
-                    and software development.
+                    Technologies and tools I use for data analysis,
+                    machine learning, and software development.
                 </p>
             </div>
 
             <div class="skills-grid">
-
                 <div class="skill-card">
                     <h3>Programming</h3>
                     <p>
-                        Python, SQL, C#, Java,
-                        HTML, CSS, JavaScript
+                        Python, SQL, C#, Java, HTML, CSS, JavaScript
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>Data Science</h3>
                     <p>
-                        Pandas, NumPy, Scikit-learn,
-                        TensorFlow, Data Cleaning,
-                        Exploratory Data Analysis
+                        Pandas, NumPy, Scikit-learn, TensorFlow,
+                        Data Cleaning, Exploratory Data Analysis
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>Data Visualization</h3>
                     <p>
-                        Power BI, Tableau,
-                        Matplotlib, Data Visualization
+                        Power BI, Tableau, Matplotlib,
+                        Data Visualization
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>Web Development</h3>
                     <p>
-                        ASP.NET MVC, C#,
-                        Database Design,
+                        ASP.NET MVC, C#, Database Design,
                         Responsive Web Development
                     </p>
                 </div>
-
             </div>
-
         </div>
     </section>
 
-
     <!-- PROJECTS SECTION -->
-
     <section class="projects-section" id="projects">
         <div class="container">
-
             <div class="section-heading">
                 <span>My work</span>
                 <h2>Featured Projects</h2>
                 <p>
-                    A selection of projects that demonstrate
-                    my interests in Data Science,
-                    Machine Learning, and Web Development.
+                    A selection of projects that demonstrate my interests
+                    in Data Science, Machine Learning, and Web Development.
                 </p>
             </div>
 
             <div class="projects-grid">
 
-
                 <!-- PROJECT 1 -->
-
                 <div class="project-card">
-
-                    <div class="project-number">
-                        PROJECT 01
-                    </div>
+                    <div class="project-number">PROJECT 01</div>
 
                     <h3>CareerGuide.AI</h3>
 
                     <p>
-                        An AI-based career and higher
-                        education recommendation system
-                        designed to help Sri Lankan
-                        school leavers explore suitable
-                        educational pathways.
+                        An AI-based career and higher education
+                        recommendation system designed to help Sri Lankan
+                        school leavers explore suitable educational pathways.
                     </p>
 
                     <div class="project-tags">
@@ -708,30 +623,32 @@
                         <span>LIME</span>
                     </div>
 
-                    <a href="YOUR_CAREERGUIDE_GITHUB_LINK"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="https://github.com/thisalideema-collab/CareerGuide.AI-repository">
-                        View Project →
+                    <a
+                        href="https://github.com/thisalideema-collab/CareerGuide.AI-repository"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View Project Repository →
                     </a>
 
+                    <a
+                        href="https://github.com/thisalideema-collab/CareerGuide.AI-repository/tree/main/reports"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View ML Training Reports →
+                    </a>
                 </div>
 
-
                 <!-- PROJECT 2 -->
-
                 <div class="project-card">
-
-                    <div class="project-number">
-                        PROJECT 02
-                    </div>
+                    <div class="project-number">PROJECT 02</div>
 
                     <h3>Heart Disease Prediction</h3>
 
                     <p>
-                        A machine learning project using
-                        classification algorithms to
-                        predict the possibility of heart
+                        A machine learning project using classification
+                        algorithms to predict the possibility of heart
                         disease from health-related data.
                     </p>
 
@@ -742,32 +659,25 @@
                         <span>Machine Learning</span>
                     </div>
 
-                    <a href="YOUR_HEART_DISEASE_GITHUB_LINK"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-link">
-                        View Project →
+                    <a
+                        href="reports/Heart_Disease_Prediction_Report.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View Project Report (PDF) →
                     </a>
-
                 </div>
 
-
                 <!-- PROJECT 3 -->
-
                 <div class="project-card">
-
-                    <div class="project-number">
-                        PROJECT 03
-                    </div>
+                    <div class="project-number">PROJECT 03</div>
 
                     <h3>Sports Community Web Application</h3>
 
                     <p>
-                        A web application developed to
-                        support a sports community and
-                        provide a digital platform for
-                        sports facility booking and
-                        community activities.
+                        A web application developed to support a sports
+                        community and provide a digital platform for sports
+                        facility booking and community activities.
                     </p>
 
                     <div class="project-tags">
@@ -777,114 +687,88 @@
                         <span>Web Development</span>
                     </div>
 
-                    <a href="YOUR_SPORTS_PROJECT_GITHUB_LINK"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="https://github.com/thisalideema-collab/community-sports-booking-system">
-                        View Project →
+                    <a
+                        href="https://github.com/thisalideema-collab/community-sports-booking-system"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View Project Repository →
                     </a>
-
                 </div>
 
             </div>
-
         </div>
     </section>
 
-
     <!-- EDUCATION SECTION -->
-
     <section class="education-section" id="education">
         <div class="container">
-
             <div class="section-heading">
                 <span>My background</span>
-                <h2>Education & Learning</h2>
+                <h2>Education &amp; Learning</h2>
             </div>
 
             <div class="education-card">
-
                 <h3>Data Science</h3>
-
                 <p>
-                    Currently developing knowledge and
-                    practical experience in Data Science,
-                    Data Analytics, Machine Learning,
+                    Developing knowledge and practical experience in
+                    Data Science, Data Analytics, Machine Learning,
                     and software development.
                 </p>
 
-                <br>
-
                 <h3>Professional Development</h3>
-
                 <p>
-                    Continuously learning through
-                    professional courses, technical
-                    projects, and practical experience.
+                    Continuously learning through professional courses,
+                    technical projects, and practical experience.
                 </p>
-
             </div>
-
         </div>
     </section>
 
-
     <!-- CONTACT SECTION -->
-
     <section class="contact-section" id="contact">
         <div class="container">
-
             <div class="section-heading">
                 <span>Let's connect</span>
                 <h2>Contact Me</h2>
-
                 <p>
-                    I'm always interested in learning,
-                    collaborating, and exploring
-                    opportunities in Data Analytics
+                    I'm always interested in learning, collaborating,
+                    and exploring opportunities in Data Analytics
                     and Technology.
                 </p>
             </div>
 
             <div class="contact-buttons">
-
-                <a href="mailto:thisalideema@gmail.com"
-                   class="btn btn-primary">
+                <a
+                    href="mailto:thisalideema@gmail.com"
+                    class="btn btn-primary">
                     Email Me
                 </a>
 
-                <a href="www.linkedin.com/in/thisali-deema-a0bb73296"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn btn-secondary">
+                <a
+                    href="https://www.linkedin.com/in/thisali-deema-a0bb73296/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary">
                     LinkedIn
                 </a>
 
-                <a href=""
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn btn-secondary">
+                <a
+                    href="https://github.com/thisalideema-collab"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary">
                     GitHub
                 </a>
-
             </div>
-
         </div>
     </section>
 
-
     <!-- FOOTER -->
-
     <footer>
-        <p>
-            © 2026 Deema | Personal Portfolio
-        </p>
-
-        <p>
-            Designed and developed with 💜
-        </p>
+        <p>© 2026 Deema | Personal Portfolio</p>
+        <p>Designed and developed with 💜</p>
     </footer>
 
 </body>
 </html>
-
