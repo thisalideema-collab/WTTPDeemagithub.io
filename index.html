@@ -5,151 +5,489 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Kavintha | Personal Portfolio</title>
+    <title>Deema | Personal Portfolio</title>
+
+    <meta name="description" content="Deema's personal portfolio showcasing Data Science, Data Analytics, Machine Learning, and Web Development projects.">
 
     <style>
+        /* ===== GENERAL STYLES ===== */
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: #f8fafc;
-            line-height: 1.6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #faf8ff;
+            color: #24133f;
+            line-height: 1.7;
         }
 
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: 84%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* ===== NAVIGATION ===== */
+
         header {
-            padding: 20px 8%;
+            background: #ffffff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 20px rgba(76, 29, 149, 0.07);
+        }
+
+        .navbar {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: #111827;
         }
 
-        header h2 {
-            color: #38bdf8;
+        .logo {
+            font-size: 1.7rem;
+            font-weight: bold;
+            color: #6d28d9;
+        }
+
+        .logo span {
+            color: #a855f7;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
         }
 
         nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
+            color: #4c1d95;
+            font-weight: 500;
+            transition: 0.3s;
         }
 
         nav a:hover {
-            color: #38bdf8;
+            color: #a855f7;
         }
 
+        /* ===== HERO SECTION ===== */
+
         .hero {
-            min-height: 80vh;
+            min-height: 85vh;
             display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 60px 8%;
+            align-items: center;
+            background: linear-gradient(
+                135deg,
+                #ffffff 0%,
+                #f5f0ff 55%,
+                #ede9fe 100%
+            );
+            padding: 80px 0;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: #ede9fe;
+            color: #6d28d9;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 25px;
         }
 
         .hero h1 {
-            font-size: 3.5rem;
-            margin-bottom: 15px;
+            font-size: 4rem;
+            line-height: 1.2;
+            color: #2e1065;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #7c3aed;
         }
 
         .hero h2 {
-            color: #38bdf8;
             font-size: 1.8rem;
+            color: #7c3aed;
             margin-bottom: 20px;
         }
 
         .hero p {
-            max-width: 650px;
-            color: #cbd5e1;
             font-size: 1.1rem;
+            color: #6b5b82;
+            max-width: 700px;
+            margin-bottom: 30px;
         }
 
-        .button {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 12px 25px;
-            background: #38bdf8;
-            color: #0f172a;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-            width: fit-content;
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
         }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 28px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #7c3aed;
+            color: #ffffff;
+            box-shadow: 0 5px 15px rgba(124, 58, 237, 0.2);
+        }
+
+        .btn-primary:hover {
+            background: #5b21b6;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: #ffffff;
+            color: #6d28d9;
+            border: 1px solid #ddd6fe;
+        }
+
+        .btn-secondary:hover {
+            background: #f3e8ff;
+            transform: translateY(-3px);
+        }
+
+        /* ===== SECTION GENERAL ===== */
 
         section {
-            padding: 70px 8%;
+            padding: 90px 0;
         }
 
-        section h2 {
-            font-size: 2rem;
-            margin-bottom: 25px;
-            color: #38bdf8;
+        .section-heading {
+            text-align: center;
+            margin-bottom: 50px;
         }
 
-        .about p {
-            max-width: 800px;
-            color: #cbd5e1;
+        .section-heading span {
+            color: #a855f7;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.85rem;
         }
 
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
+        .section-heading h2 {
+            font-size: 2.5rem;
+            color: #4c1d95;
+            margin-top: 10px;
         }
 
-        .skills span {
-            background: #1e293b;
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid #334155;
+        .section-heading p {
+            color: #7c6b91;
+            max-width: 650px;
+            margin: 10px auto 0;
         }
 
-        .projects {
+        /* ===== ABOUT SECTION ===== */
+
+        .about {
+            background: #ffffff;
+        }
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            color: #6b5b82;
+            font-size: 1.05rem;
+            margin-bottom: 18px;
+        }
+
+        .about-highlight {
+            background: #f5f0ff;
+            border-left: 5px solid #8b5cf6;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+            text-align: left;
+            color: #5b21b6;
+        }
+
+        /* ===== SKILLS SECTION ===== */
+
+        .skills-section {
+            background: #faf8ff;
+        }
+
+        .skills-grid {
             display: grid;
             grid-template-columns:
-                repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #eee5ff;
+            box-shadow: 0 5px 20px rgba(76, 29, 149, 0.05);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(76, 29, 149, 0.12);
+        }
+
+        .skill-card h3 {
+            color: #6d28d9;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .skill-card p {
+            color: #7c6b91;
+            font-size: 0.95rem;
+        }
+
+        /* ===== PROJECTS SECTION ===== */
+
+        .projects-section {
+            background: #ffffff;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
         }
 
         .project-card {
-            background: #1e293b;
-            padding: 25px;
-            border-radius: 12px;
-            border: 1px solid #334155;
+            background: #faf8ff;
+            border: 1px solid #e9d5ff;
+            border-radius: 16px;
+            padding: 30px;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 30px rgba(109, 40, 217, 0.12);
+        }
+
+        .project-number {
+            color: #a855f7;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 15px;
         }
 
         .project-card h3 {
-            margin-bottom: 12px;
-            color: #f8fafc;
+            color: #4c1d95;
+            font-size: 1.35rem;
+            margin-bottom: 15px;
         }
 
         .project-card p {
-            color: #cbd5e1;
+            color: #7c6b91;
+            margin-bottom: 20px;
+            flex-grow: 1;
         }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 25px;
+        }
+
+        .project-tags span {
+            background: #ede9fe;
+            color: #6d28d9;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .project-link {
+            color: #7c3aed;
+            font-weight: 700;
+        }
+
+        .project-link:hover {
+            color: #4c1d95;
+        }
+
+        /* ===== EDUCATION SECTION ===== */
+
+        .education-section {
+            background: #faf8ff;
+        }
+
+        .education-card {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 15px;
+            border: 1px solid #e9d5ff;
+            box-shadow: 0 5px 20px rgba(76, 29, 149, 0.05);
+        }
+
+        .education-card h3 {
+            color: #6d28d9;
+            margin-bottom: 10px;
+        }
+
+        .education-card p {
+            color: #7c6b91;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+
+        .contact-section {
+            background: linear-gradient(
+                135deg,
+                #6d28d9,
+                #4c1d95
+            );
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .contact-section .section-heading h2 {
+            color: #ffffff;
+        }
+
+        .contact-section .section-heading span {
+            color: #ddd6fe;
+        }
+
+        .contact-section .section-heading p {
+            color: #ede9fe;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-buttons .btn-primary {
+            background: #ffffff;
+            color: #6d28d9;
+        }
+
+        .contact-buttons .btn-primary:hover {
+            background: #ede9fe;
+        }
+
+        .contact-buttons .btn-secondary {
+            background: transparent;
+            color: #ffffff;
+            border: 1px solid #c4b5fd;
+        }
+
+        .contact-buttons .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* ===== FOOTER ===== */
 
         footer {
+            background: #2e1065;
+            color: #ddd6fe;
             text-align: center;
             padding: 25px;
-            background: #111827;
-            color: #94a3b8;
+            font-size: 0.9rem;
         }
 
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 2.4rem;
+        /* ===== RESPONSIVE DESIGN ===== */
+
+        @media (max-width: 768px) {
+
+            .container {
+                width: 90%;
             }
 
-            header {
+            .navbar {
                 flex-direction: column;
                 gap: 15px;
             }
 
+            nav {
+                gap: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
             nav a {
-                margin: 0 8px;
+                font-size: 0.9rem;
+            }
+
+            .hero {
+                min-height: 70vh;
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 2.7rem;
+            }
+
+            .hero h2 {
+                font-size: 1.4rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            section {
+                padding: 65px 0;
+            }
+
+            .section-heading h2 {
+                font-size: 2rem;
+            }
+
+            .education-card {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .btn {
+                text-align: center;
             }
         }
     </style>
@@ -157,105 +495,394 @@
 
 <body>
 
-    <header>
-        <h2>Kavintha</h2>
+    <!-- NAVIGATION -->
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-        </nav>
+    <header>
+        <div class="container navbar">
+
+            <a href="#home" class="logo">
+                Deema<span>.</span>
+            </a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
     </header>
 
-    <div class="hero">
-        <h1>Hi, I'm Deema👋</h1>
 
-        <h2>Aspiring Data Analyst & Developer</h2>
+    <!-- HERO SECTION -->
 
-        <p>
-            I am passionate about data analytics, machine learning,
-            and building practical software solutions.
-            I enjoy transforming data into meaningful insights
-            and solving real-world problems through technology.
-        </p>
+    <section class="hero" id="home">
+        <div class="container">
 
-        <a href="#projects" class="button">
-            Explore My Projects
-        </a>
-    </div>
+            <div class="hero-content">
 
-    <section id="about" class="about">
-        <h2>About Me</h2>
+                <div class="hero-label">
+                    Welcome to my portfolio
+                </div>
 
-        <p>
-            I am an aspiring Data Analyst with an interest in
-            Data Science, Machine Learning, and Web Development.
-            I enjoy learning new technologies and developing
-            projects that combine analytical thinking
-            with practical applications.
-        </p>
-    </section>
+                <h1>
+                    Hi, I'm <span>Deema</span> 👋
+                </h1>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
-
-        <div class="skills">
-            <span>Python</span>
-            <span>SQL</span>
-            <span>Machine Learning</span>
-            <span>Pandas</span>
-            <span>NumPy</span>
-            <span>Scikit-learn</span>
-            <span>Power BI</span>
-            <span>Tableau</span>
-            <span>C#</span>
-            <span>ASP.NET MVC</span>
-            <span>HTML & CSS</span>
-        </div>
-    </section>
-
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="projects">
-
-            <div class="project-card">
-                <h3>CareerGuide.AI</h3>
+                <h2>
+                    Aspiring Data Analyst & Developer
+                </h2>
 
                 <p>
-                    An AI-based career and higher education
-                    recommendation system designed to help
-                    Sri Lankan school leavers explore
-                    suitable educational pathways.
+                    I am passionate about data analytics,
+                    machine learning, and developing practical
+                    software solutions. I enjoy transforming
+                    data into meaningful insights and solving
+                    real-world problems through technology.
                 </p>
-            </div>
 
-            <div class="project-card">
-                <h3>Heart Disease Prediction</h3>
+                <div class="hero-buttons">
 
-                <p>
-                    A machine learning project that uses
-                    classification algorithms to predict
-                    the possibility of heart disease
-                    from health-related data.
-                </p>
-            </div>
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Projects
+                    </a>
 
-            <div class="project-card">
-                <h3>Sports Community Web Application</h3>
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
 
-                <p>
-                    A web-based sports community project
-                    designed to support sports activities
-                    and facility booking.
-                </p>
+                </div>
+
             </div>
 
         </div>
     </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+        <div class="container">
+
+            <div class="section-heading">
+                <span>Get to know me</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    I am an aspiring Data Analyst with an
+                    interest in Data Science, Machine Learning,
+                    and Web Development.
+                </p>
+
+                <p>
+                    I enjoy working with data, exploring
+                    patterns, building predictive models,
+                    and creating applications that provide
+                    practical solutions to real-world problems.
+                </p>
+
+                <p>
+                    My goal is to continuously improve my
+                    technical and analytical skills while
+                    developing meaningful projects and
+                    growing as a technology professional.
+                </p>
+
+                <div class="about-highlight">
+                    <strong>My career goal:</strong>
+                    To begin my career as a Data Analyst
+                    and develop expertise in data-driven
+                    decision-making, with a long-term
+                    aspiration to become a lecturer.
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section class="skills-section" id="skills">
+        <div class="container">
+
+            <div class="section-heading">
+                <span>What I work with</span>
+                <h2>Technical Skills</h2>
+                <p>
+                    Technologies and tools I use for
+                    data analysis, machine learning,
+                    and software development.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>
+                        Python, SQL, C#, Java,
+                        HTML, CSS, JavaScript
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Data Science</h3>
+                    <p>
+                        Pandas, NumPy, Scikit-learn,
+                        TensorFlow, Data Cleaning,
+                        Exploratory Data Analysis
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Data Visualization</h3>
+                    <p>
+                        Power BI, Tableau,
+                        Matplotlib, Data Visualization
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>
+                        ASP.NET MVC, C#,
+                        Database Design,
+                        Responsive Web Development
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="projects-section" id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span>My work</span>
+                <h2>Featured Projects</h2>
+                <p>
+                    A selection of projects that demonstrate
+                    my interests in Data Science,
+                    Machine Learning, and Web Development.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+
+                <!-- PROJECT 1 -->
+
+                <div class="project-card">
+
+                    <div class="project-number">
+                        PROJECT 01
+                    </div>
+
+                    <h3>CareerGuide.AI</h3>
+
+                    <p>
+                        An AI-based career and higher
+                        education recommendation system
+                        designed to help Sri Lankan
+                        school leavers explore suitable
+                        educational pathways.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>SHAP</span>
+                        <span>LIME</span>
+                    </div>
+
+                    <a href="YOUR_CAREERGUIDE_GITHUB_LINK"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Project →
+                    </a>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+
+                <div class="project-card">
+
+                    <div class="project-number">
+                        PROJECT 02
+                    </div>
+
+                    <h3>Heart Disease Prediction</h3>
+
+                    <p>
+                        A machine learning project using
+                        classification algorithms to
+                        predict the possibility of heart
+                        disease from health-related data.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Scikit-learn</span>
+                        <span>Machine Learning</span>
+                    </div>
+
+                    <a href="YOUR_HEART_DISEASE_GITHUB_LINK"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Project →
+                    </a>
+
+                </div>
+
+
+                <!-- PROJECT 3 -->
+
+                <div class="project-card">
+
+                    <div class="project-number">
+                        PROJECT 03
+                    </div>
+
+                    <h3>Sports Community Web Application</h3>
+
+                    <p>
+                        A web application developed to
+                        support a sports community and
+                        provide a digital platform for
+                        sports facility booking and
+                        community activities.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>C#</span>
+                        <span>ASP.NET MVC</span>
+                        <span>SQL</span>
+                        <span>Web Development</span>
+                    </div>
+
+                    <a href="YOUR_SPORTS_PROJECT_GITHUB_LINK"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Project →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section class="education-section" id="education">
+        <div class="container">
+
+            <div class="section-heading">
+                <span>My background</span>
+                <h2>Education & Learning</h2>
+            </div>
+
+            <div class="education-card">
+
+                <h3>Data Science</h3>
+
+                <p>
+                    Currently developing knowledge and
+                    practical experience in Data Science,
+                    Data Analytics, Machine Learning,
+                    and software development.
+                </p>
+
+                <br>
+
+                <h3>Professional Development</h3>
+
+                <p>
+                    Continuously learning through
+                    professional courses, technical
+                    projects, and practical experience.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+
+            <div class="section-heading">
+                <span>Let's connect</span>
+                <h2>Contact Me</h2>
+
+                <p>
+                    I'm always interested in learning,
+                    collaborating, and exploring
+                    opportunities in Data Analytics
+                    and Technology.
+                </p>
+            </div>
+
+            <div class="contact-buttons">
+
+                <a href="mailto:YOUR_EMAIL_ADDRESS"
+                   class="btn btn-primary">
+                    Email Me
+                </a>
+
+                <a href="YOUR_LINKEDIN_PROFILE"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-secondary">
+                    LinkedIn
+                </a>
+
+                <a href="YOUR_GITHUB_PROFILE"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-secondary">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
 
     <footer>
-        <p>© 2026 Kavintha | Personal Portfolio</p>
+        <p>
+            © 2026 Deema | Personal Portfolio
+        </p>
+
+        <p>
+            Designed and developed with 💜
+        </p>
     </footer>
 
 </body>
